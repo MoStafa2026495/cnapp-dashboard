@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "data": [
+            {
+              "label": "Connected",
+              "value": 2
+            },
+            {
+              "label": "Not Connected",
+              "value": 2
+            }
+          ],
+          "id": "cspm-cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Connected vs. not connected cloud accounts.",
+          "type": "donut"
+        },
+        {
+          "data": [
+            {
+              "label": "Failed",
+              "value": 1689
+            },
+            {
+              "label": "Warning",
+              "value": 681
+            },
+            {
+              "label": "Not Available",
+              "value": 36
+            },
+            {
+              "label": "Passed",
+              "value": 7253
+            }
+          ],
+          "id": "cspm-risk-assessment",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Risk findings across connected cloud accounts.",
+          "type": "donut"
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "data": [],
+          "id": "cwpp-namespace-alerts",
+          "name": "Top Namespace Specific Alerts",
+          "text": "No data available for this widget yet.",
+          "type": "empty"
+        },
+        {
+          "data": [],
+          "id": "cwpp-workload-alerts",
+          "name": "Workload Alerts",
+          "text": "No data available for this widget yet.",
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "id": "registry-scan",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "data": [
+            {
+              "label": "Critical",
+              "value": 9
+            },
+            {
+              "label": "High",
+              "value": 150
+            },
+            {
+              "label": "Medium",
+              "value": 400
+            },
+            {
+              "label": "Low",
+              "value": 800
+            }
+          ],
+          "id": "registry-image-risk",
+          "name": "Image Risk Assessment",
+          "text": "Vulnerability severity across scanned images.",
+          "type": "bar"
+        },
+        {
+          "data": [
+            {
+              "label": "Critical",
+              "value": 2
+            },
+            {
+              "label": "High",
+              "value": 2
+            },
+            {
+              "label": "Medium",
+              "value": 10
+            },
+            {
+              "label": "Low",
+              "value": 40
+            }
+          ],
+          "id": "registry-image-security",
+          "name": "Image Security Issues",
+          "text": "Security issues found in scanned images.",
+          "type": "bar"
+        }
+      ]
+    }
+  ]
+}
